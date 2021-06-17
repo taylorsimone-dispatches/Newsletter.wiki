@@ -1,1 +1,1 @@
-# Welcome to the Newsletter wiki!
+## Solipsism
