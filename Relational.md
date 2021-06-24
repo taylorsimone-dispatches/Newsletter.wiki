@@ -7,7 +7,7 @@ How does one become a sensitive thinker or problem solver?
 I like to think about when I was freshly unaware in the day-to-day operations of the motion picture world
 I quickly realized how highly interconnected and detailed each day dynamically could be. 
 
-In my worldview computers are the backbone of the motion picture world. It's an untold story how Hollywood North went from crewing by pen, paper, a single monitor, and phone to the present day interplay of tens of thousands technicians
+In my worldview computers are the backbone of film and television and not solely from post production standpoint. It's an untold story how Hollywood North went from crewing by pen, paper, a single monitor, and phone to the present day interplay of tens of thousands technicians
 
 Someone at one point asked: 
 
