@@ -4,7 +4,7 @@ Learn by consequences.
 
 How does one become a sensitive thinker or problem solver?
 ----
-I like to think about when I was freshly unaware in the day-to-day operations of the motion picture world
+I like to think about when I was freshly unaware in the day-to-day operations of the motion picture world.
 I quickly realized how highly interconnected and detailed each day dynamically could be. 
 
 7:03 AM
@@ -23,7 +23,7 @@ Someone at one point asked:
 
 What would a motion picture database look like and what purpose could it serve? 
 
-How can we outsource workers to a movie if a productions demand levels for crew our short?
+How can we outsource workers to a movie if a productions demand levels for crew are short?
 
 How can we improve our reporting systems? 
 
@@ -33,7 +33,7 @@ What would an algorithm look like for a deal memo or a call sheet?
 
 A database was coded from scratch in the early 2000s: Relational database systems and explainable SQL. What was needed was the agility to recall and change information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. 
 
-Simply put tasks needed to be broken down as relational computer systems are often ubiquitous with data.
+Simply put tasks needed to be broken down as relational systems are often ubiquitous with how businesses use data depending on the scope or size.
 
 
 From the smallest detail of using an asterisk wildcard or a simple checkbox; a tiny action saves units of time hourly, daily, and weekly in the circuit of crews working on tv shows and movies. Relational thinking taught me how to see the efficiency of how one function can change the productivity outcome of the motion picture sector:
