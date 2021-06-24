@@ -7,11 +7,21 @@ How does one become a sensitive thinker or problem solver?
 I like to think about when I was freshly unaware in the day-to-day operations of the motion picture world
 I quickly realized how highly interconnected and detailed each day dynamically could be. 
 
-In my worldview computers are the backbone of film and television and not solely from post production standpoint. It's an untold story how Hollywood North went from crewing by pen, paper, a single monitor, and phone to the present day interplay of tens of thousands technicians
+7:03 AM
+
+WHERE ARE YOU GOING?
+RIVERDALE 
+CREW CALL 7:00
+2 GRIPS
+
+
+In my worldview computers are the backbone of film and television through the entire cycle of a production. We typically think of computers with post-production via editing, VFX, SPFX, Sound, etc It's an untold story how Hollywood North went from crewing by pen, paper, a single monitor, and phone to the present day interplay of tens of thousands technicians
 
 Someone at one point asked: 
 
-How can we outsource workers to a movie? 
+What would a motion picture database look like and what purpose could it serve? 
+
+How can we outsource workers to a movie if a productions demand levels for crew our short?
 
 How can we improve our reporting systems? 
 
@@ -19,10 +29,10 @@ How can we multi-task with precision?
 
 What would an algorithm look like for a deal memo or a call sheet? 
 
-The theory that changed everything: Relational database systems and making SQL explainable. What was needed was the agility to recall and change information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. 
+The theory that changed everything: Relational database systems and explainable SQL. What was needed was the agility to recall and change information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. 
 
 
-From the smallest detail of using an asterisk wildcard or a simple checkbox; a tiny action saves units of time hourly, daily, and weekly. Relational thinking taught me how to see the efficiency of how one function can change the productivity outcome of a large environment: Movies
+From the smallest detail of using an asterisk wildcard or a simple checkbox; a tiny action saves units of time hourly, daily, and weekly in the circuit of crews working on tv shows and movies. Relational thinking taught me how to see the efficiency of how one function can change the productivity outcome of a large environment: Movies
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">2 revelations I&#39;ve had with database design.<br><br>▫️Time. <br><br>If a problem is consuming time identify how your design could help improve or solve the problem.<br><br>&gt;&gt;&gt; Next: search for questions.<br><br>How could this task be simplified? <br><br>What outcomes can I anticipate if I test this?<br><br>1/</p>&mdash; Taylor Simone (@Simone_0177) <a href="https://twitter.com/Simone_0177/status/1373365541553905666?ref_src=twsrc%5Etfw">March 20, 2021</a></blockquote> 
 
