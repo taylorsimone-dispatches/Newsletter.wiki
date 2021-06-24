@@ -16,7 +16,7 @@ CREW CALL 7:00
 2 GRIPS
 
 
-In my worldview computers are the backbone of film and television through the entire cycle of a production. We typically think of computers with post-production via editing, VFX, SPFX, Sound, and so forth. It's an untold story how Hollywood North went from crewing by pen, paper, a single monitor, and phone to the present day interplay of tens of thousands technicians
+In my worldview computers are the backbone of film and television through the entire cycle of a production. We typically think of computers with post-production via editing, VFX, SPFX, Sound, and so forth. It's an untold story how Hollywood North went from crewing by pen, paper, a single monitor, and phone to the present day interplay of tens of thousands technicians working on film and television sets.
 
 Someone at one point asked: 
 
