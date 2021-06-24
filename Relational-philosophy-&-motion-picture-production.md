@@ -11,6 +11,7 @@ I quickly realized how highly interconnected and detailed each day dynamically c
 
 WHERE ARE YOU GOING?
 RIVERDALE 
+
 CREW CALL 7:00
 2 GRIPS
 
