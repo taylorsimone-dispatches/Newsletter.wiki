@@ -24,6 +24,8 @@ From the smallest detail of using an asterisk wildcard or a simple checkbox; a t
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">2 revelations I&#39;ve had with database design.<br><br>▫️Time. <br><br>If a problem is consuming time identify how your design could help improve or solve the problem.<br><br>&gt;&gt;&gt; Next: search for questions.<br><br>How could this task be simplified? <br><br>What outcomes can I anticipate if I test this?<br><br>1/</p>&mdash; Taylor Simone (@Simone_0177) <a href="https://twitter.com/Simone_0177/status/1373365541553905666?ref_src=twsrc%5Etfw">March 20, 2021</a></blockquote> 
 
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">▫️Naming. <br><br>A resolution is “What could be?”<br><br>Understanding how your database is being used or what it should tell you requires thinking about how data changes.<br><br>The details are in the columns.<br><br>If there’s a change in data be specific when naming or defining a column. <br><br>2/</p>&mdash; Taylor Simone (@Simone_0177) <a href="https://twitter.com/Simone_0177/status/1373365542313099264?ref_src=twsrc%5Etfw">March 20, 2021</a></blockquote>
+
 Everyday I learn or interpret something new about what I can or cannot see. 
 Premeditatively I need to dream about the inner wires and workings of big consequences in my waking and dreaming life. 
 
