@@ -20,7 +20,7 @@ CREW CALL 7:00
 MAIN UNIT
 
 
-In my worldview computers are the backbone of film and television through the entire cycle of a production until the final wrap, de-rig, and accountant closes the last payroll. We typically think of computers with post-production via editing, VFX, SPFX, Sound, and so forth. It's an untold story how Hollywood North went from crewing by pen, paper, a single monitor, and phone to the present day interplay of tens of thousands technicians working on film and television sets.
+In my worldview computers are the backbone of film and television through the entire cycle of a production whether it's pre-production or until the final wrap, de-rig, and accountant closes the last payroll. We typically think of computers with post-production via Editing, VFX, SPFX, Sound. It's an untold story how Hollywood North went from crewing by pen, paper, a single monitor, and phone to the present day interplay of tens of thousands technicians working on film and television sets.
 
 Someone at one point asked: 
 
@@ -34,16 +34,15 @@ How can we multi-task with precision?
 
 What would an algorithm look like for a deal memo or a call sheet? 
 
-A database was coded from scratch in the early 2000s: Relational database systems and explainable SQL. What was needed was the agility to recall and change information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. 
+A database was coded from scratch in the early 2000s and movie dispatchers were engaged in the process using Relational database systems using SQL. What was needed was the agility to recall and change information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. 
 
 Simply put tasks needed to be broken down as relational systems are often ubiquitous with how businesses use data depending on the scope, size, or purpose.
 
-Relational data in the most elementary terms is how data is connected with one another instead of a single output or individual set of data being analyzed. Visually, relational data may take the form of columns, tables, and rows to categorize and sort meaning. 
+Relational data in the most elementary terms is how data is connected with one another instead of a single output or individual set of data being analyzed. Visually, relational data may take the form of columns, tables, and rows to sort, categorize, and classify meaning for multiple sets of information. 
 
-In film, if I'm entering data all the columns I'm using are dependent on one another relationally in order to complete the task. From crew call to the film production title. 
+In film, if I'm entering data all the columns I'm using are dependent on one another relationally in order to complete the task. From crew call to the film production title SQL and Relational computing systems revolutionized how we do the work of movie dispatchers as the film and television sector continues to exponentially grow. 
 
-
-From the smallest detail of using an asterisk wildcard or a simple checkbox; a tiny action saves units of time hourly, daily, and weekly in the circuit of crews working on tv shows and movies. Relational thinking taught me how to see the efficiency of how one function can change the productivity outcome of the motion picture sector:
+When I was taking computer science I wasn't taught how to type with one hand while taking notes or entering data while speaking on the phone given the speed of workflow in film from the smallest detail of using an asterisk wildcard or a simple checkbox; a tiny action saves units of time hourly, daily, and weekly in the circuit of crews working on tv shows and movies. Relational thinking taught me how to see the efficiency of how one function can change the productivity outcome of the motion picture sector while interfacing with a multiplicity of people:
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">2 revelations I&#39;ve had with database design.<br><br>▫️Time. <br><br>If a problem is consuming time identify how your design could help improve or solve the problem.<br><br>&gt;&gt;&gt; Next: search for questions.<br><br>How could this task be simplified? <br><br>What outcomes can I anticipate if I test this?<br><br>1/</p>&mdash; Taylor Simone (@Simone_0177) <a href="https://twitter.com/Simone_0177/status/1373365541553905666?ref_src=twsrc%5Etfw">March 20, 2021</a></blockquote> 
 
