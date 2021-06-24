@@ -33,7 +33,7 @@ What would an algorithm look like for a deal memo or a call sheet?
 
 A database was coded from scratch in the early 2000s: Relational database systems and explainable SQL. What was needed was the agility to recall and change information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. 
 
-Simply put tasks needed to be broken down as relational systems are often ubiquitous with how businesses use data depending on the scope or size.
+Simply put tasks needed to be broken down as relational systems are often ubiquitous with how businesses use data depending on the scope, size, or purpose.
 
 
 From the smallest detail of using an asterisk wildcard or a simple checkbox; a tiny action saves units of time hourly, daily, and weekly in the circuit of crews working on tv shows and movies. Relational thinking taught me how to see the efficiency of how one function can change the productivity outcome of the motion picture sector:
