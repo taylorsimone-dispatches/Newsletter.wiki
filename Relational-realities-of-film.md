@@ -24,8 +24,6 @@ MAIN UNIT
 
 
 
-Someone at one point asked: 
-
 ▫️ What would a motion picture database look like and what purpose could it serve? 
 
 ▫️ How can we outsource workers to a movie if a productions demand levels for crew are short?
