@@ -26,15 +26,15 @@ MAIN UNIT
 
 Someone at one point asked: 
 
-What would a motion picture database look like and what purpose could it serve? 
+▫️ What would a motion picture database look like and what purpose could it serve? 
 
-How can we outsource workers to a movie if a productions demand levels for crew are short?
+▫️ How can we outsource workers to a movie if a productions demand levels for crew are short?
 
-How can we improve our reporting systems? 
+▫️ What can we do to improve our reporting systems? 
 
-How can we multi-task with precision?
+▫️ How should we multi-task with precision?
 
-What would an algorithm look like for a deal memo or a call sheet? 
+▫️ What would an algorithm look like for a deal memo or a call sheet? 
 
 A relational database was coded from scratch in the early 2000s. Movie dispatchers were engaged in the process as SQL became the programming language to complete the vision. What was needed was the agility to recall and change information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. Movie dispatchers synthesize the entire macro picture of film production you're always attuned to the production news cycle whether it's charts, emails, phone calls, or reports which means data is king.  
 
