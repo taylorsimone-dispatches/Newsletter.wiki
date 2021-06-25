@@ -34,7 +34,7 @@ MAIN UNIT
 
 ▫️ What would an algorithm look like for a deal memo or a call sheet? 
 
-A relational database was coded from scratch in the early 2000s. Movie dispatchers were engaged in the process as SQL became the programming language to complete the vision. What was needed was the agility to recall and change information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. Movie dispatchers synthesize the entire macro picture of film production you're always attuned to the production news cycle whether it's charts, emails, phone calls, or reports which means data is king.  
+A relational database was coded from scratch in the early 2000s. Movie dispatchers were engaged in the process as SQL became the programming language to complete the vision. What was needed was the agility to recall, change, and improve information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. Movie dispatchers synthesize the entire macro picture of film production you're always attuned to the production news cycle whether it's charts, emails, phone calls, or reports which means data is king.  
 
 Simply put tasks needed to be broken down as relational systems are often ubiquitous with how businesses use data depending on the scope, size, or purpose. In film - task deadlines are completed by minutes or hourly depending on prioritization of work flow. Relational data in the most elementary terms is how data is connected with one another instead of a single output or individual set of data being analyzed. Visually, relational data may take the form of columns, tables, and rows to sort, categorize, and classify meaning for multiple sets of information. 
 
