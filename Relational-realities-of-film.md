@@ -5,10 +5,7 @@ Learn by consequences.
 How does one become a sensitive thinker or problem solver?
 ----
 
-People use multiple databases a day often without realizing. 
-
-I like to think about when I was freshly unaware in the day-to-day operations of the motion picture world.
-I quickly realized how highly interconnected and detailed each day dynamically could be. 
+People use multiple databases a day often without realizing which is why it's important to interview how one thinks about data. I like to think about when I was freshly unaware in the day-to-day operations of the motion picture world. I quickly realized how highly interconnected and detailed each day dynamically could be. 
 
 7:03 AM
 
@@ -34,7 +31,7 @@ MAIN UNIT
 
 ▫️ What would an algorithm look like for a deal memo or a call sheet? 
 
-A relational database was coded from scratch in the early 2000s. Movie dispatchers were engaged in the process as SQL became the programming language to complete the vision. What was needed was the agility to recall, change, and improve information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. Movie dispatchers synthesize the entire macro viewpoint of film production. We're attuned to the production news cycle whether it's charts, emails, phone calls, or reports which means in my view data is king.  
+A relational database was coded from scratch in the early 2000s. Movie dispatchers were engaged in the process as SQL became the programming language to complete the vision. What was needed was the agility to recall, change, and improve information on a moment's notice while on the phone with a production office to do our jobs as quickly as possible. Movie dispatchers synthesize the entire macro viewpoint of film production. We're attuned to the production news cycle whether it's charts, emails, phone calls, or reports. So which is king? Content or data? 
 
 Why relational for the motion picture sector? Simply put tasks needed to be broken down as relational systems are often ubiquitous with how businesses use data depending on the scope, size, or purpose. In film - task deadlines are completed by minutes or hourly depending on prioritization of work flow. Relational data in the most elementary terms is how data is connected with one another instead of a single output or individual set of data being analyzed. Visually, relational data may take the form of columns, tables, and rows to sort, categorize, and classify meaning for multiple sets of information. 
 
