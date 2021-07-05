@@ -5,7 +5,7 @@ Learn by consequences.
 How does one become a sensitive thinker or problem solver?
 ----
 
-People use multiple databases a day often without realizing which is why it's important to interview how one thinks about data. I like to think about when I was freshly unaware in the day-to-day operations of the motion picture world. I quickly realized how highly interconnected and detailed each day dynamically could be. 
+People use multiple databases a day often without realizing. We form opinions on data subconsciously while not always self interviewing our true thoughts on how data is used in every facet of society as our world becomes increasingly interconnected. I like to think about when I was freshly unaware in the day-to-day operations of the motion picture world. I quickly realized how highly interconnected and detailed each day dynamically could be. 
 
 7:03 AM
 
